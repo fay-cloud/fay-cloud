@@ -31,7 +31,7 @@ I'm a Data Engineer based in the Netherlands, with a background in Data Analytic
 - 🔭 I’m working as a Data Engineer, building scalable data pipelines and cloud data solutions.<br>
 - ⚙️ I work with Python, SQL, Airflow, dbt, Snowflake, Databricks and Azure.<br>
 - ☁️ I build cloud data platforms, ETL/ELT pipelines, analytical data models and automated data quality solutions.<br>
-- 📚 Certified Microsoft Fabric and advancing my Azure Data Engineering and Databricks expertise.<br>
+- 📚 Certified Microsoft Fabric Data Engineering Associate and advancing my Azure Data Engineering and Databricks expertise.<br>
 - 🎓 I hold an MSc in Data Science with a strong background in analytics and data engineering.<br>
 - ⚡ I enjoy turning messy data into clean, reliable systems.
 </p>
