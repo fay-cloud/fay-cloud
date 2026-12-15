@@ -47,7 +47,7 @@ I'm a Data Engineer based in the Netherlands, with a background in Data Analytic
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
   <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="AWS logo" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" height="40" alt="AWS logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
   <img width="12" />
@@ -71,7 +71,7 @@ I'm a Data Engineer based in the Netherlands, with a background in Data Analytic
   <img width="12" />
   <img src="https://cdn.simpleicons.org/apacheairflow/017CEE" height="40" alt="apache airflow logo"  />
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/dbt/FF694A" height="40" alt="dbt logo"  />
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" height="40" alt="dbt logo" />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="40" alt="apache spark logo"  />
   <img width="12" />
