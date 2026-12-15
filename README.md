@@ -47,7 +47,7 @@ I'm a Data Engineer based in the Netherlands, with a background in Data Analytic
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="aws logo"  />
+  <img src="https://cdn.simpleicons.org/amazonwebservices/232F3E" height="40" alt="AWS" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
   <img width="12" />
@@ -76,7 +76,6 @@ I'm a Data Engineer based in the Netherlands, with a background in Data Analytic
   <img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="40" alt="apache spark logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/apachekafka/231F20" height="40" alt="apache kafka logo"  />
-  <img src="https://cdn.simpleicons.org/amazonaws/232F3E" height="40" alt="AWS logo" />
 </div>
 
 ###
