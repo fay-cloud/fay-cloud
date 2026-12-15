@@ -47,7 +47,7 @@ I'm a Data Engineer based in the Netherlands, with a background in Data Analytic
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/amazonwebservices/232F3E" height="40" alt="AWS" />
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/amazonwebservices.svg" height="40" alt="AWS logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
   <img width="12" />
